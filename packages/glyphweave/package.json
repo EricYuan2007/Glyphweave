@@ -50,7 +50,7 @@
     "zod": "4.6.7",
     "execa": "^10.2.1",
     "hast-util-sanitize": "^5.0.2",
-    "hast-util-to-html": "^9.0.6",
+    "hast-util-to-html": "^9.0.7",
     "rehype-parse": "^9.0.1",
     "rehype-sanitize": "^6.0.0",
     "shiki": "4.5.0",
