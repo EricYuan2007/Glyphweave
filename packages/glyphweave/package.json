@@ -57,7 +57,7 @@
     "unified": "^11.0.5",
     "unist-util-visit": "^5.2.0",
     "opentype.js": "2.0.0",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "tinyglobby": "^0.2.17"
   },
   "engines": {
